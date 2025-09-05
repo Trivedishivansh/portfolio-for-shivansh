@@ -1,28 +1,23 @@
-import { NextResponse } from "next/server";
-import { Resend } from "resend";
+// import { EmailTemplate } from '../../../components/EmailTemplate';
+import { Resend } from 'resend';
 
-const resend = new Resend(process.env.RESEND_API_KEY);
-const fromEmail = process.env.FROM_EMAIL;
+const resend = new Resend(re_MzNv7LBZ_EkefiXuE1PY1wpGZMAkth4BJ);
 
-export async function POST(req, res) {
-  const { email, subject, message } = await req.json();
-  console.log(email, subject, message);
+export async function POST() {
   try {
-    const data = await resend.emails.send({
-      from: fromEmail,
-      to: [fromEmail, email],
-      subject: subject,
-      react: (
-        <>
-          <h1>{subject}</h1>
-          <p>Thank you for contacting us!</p>
-          <p>New message submitted:</p>
-          <p>{message}</p>
-        </>
-      ),
+    const { data, error } = await resend.emails.send({
+      from: 'Acme <vandan34@gmail.com>',
+      to: ['shivanahtrivedi@gmail.com'],
+      subject: 'Hello world',
+      react: EmailTemplate({ firstName: 'John' }),
     });
-    return NextResponse.json(data);
+
+    if (error) {
+      return Response.json({ error }, { status: 500 });
+    }
+
+    return Response.json(data);
   } catch (error) {
-    return NextResponse.json({ error });
+    return Response.json({ error }, { status: 500 });
   }
 }

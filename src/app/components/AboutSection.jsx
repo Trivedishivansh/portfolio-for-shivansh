@@ -9,12 +9,12 @@ const TAB_DATA = [
     id: "skills",
     content: (
       <ul className="list-disc pl-2">
+        <li>Java</li>
         <li>Node.js</li>
-        <li>Express</li>
-        <li>PostgreSQL</li>
-        <li>Sequelize</li>
+        <li>Express.js</li>
         <li>JavaScript</li>
-        <li>React</li>
+        <li>SQL</li>
+       
       </ul>
     ),
   },
@@ -23,8 +23,9 @@ const TAB_DATA = [
     id: "education",
     content: (
       <ul className="list-disc pl-2">
-        <li>Fullstack Academy of Code</li>
-        <li>University of California, Santa Cruz</li>
+        <li>̥Bachelor of Engineering in Information Technology</li>
+        <li>KJIT-Savli (GTU)</li>
+        <li>CGPA : 8.5</li>
       </ul>
     ),
   },
@@ -33,8 +34,11 @@ const TAB_DATA = [
     id: "certifications",
     content: (
       <ul className="list-disc pl-2">
-        <li>AWS Cloud Practitioner</li>
-        <li>Google Professional Cloud Developer</li>
+        <li>Solved 150+ Data Structures & Algorithms problems on LeetCode and HackerRank</li>
+        <li> Completed SAP Foundation Course.</li>
+        <li> Participated in Odoo Hackathon and Adobe Hackathon, contributing to innovative
+ solutions in team-based projects</li>
+        
       </ul>
     ),
   },
@@ -57,12 +61,7 @@ const AboutSection = () => {
         <div className="mt-4 md:mt-0 text-left flex flex-col h-full">
           <h2 className="text-4xl font-bold text-white mb-4">About Me</h2>
           <p className="text-base lg:text-lg">
-            I am a full stack web developer with a passion for creating
-            interactive and responsive web applications. I have experience
-            working with JavaScript, React, Redux, Node.js, Express, PostgreSQL,
-            Sequelize, HTML, CSS, and Git. I am a quick learner and I am always
-            looking to expand my knowledge and skill set. I am a team player and
-            I am excited to work with others to create amazing applications.
+           Hi, I’m Shivansh 👋, an aspiring Software Engineer with a love for creating impactful digital solutions. My journey in tech started with curiosity about how apps work, and over time it grew into a passion for coding, problem-solving, and building real-world projects. I’ve gained practical experience through internships and projects that sharpened my skills in web development, databases, and AI tools. When I’m not coding, I enjoy exploring tech trends, brainstorming new ideas, and working on side projects that challenge me.
           </p>
           <div className="flex flex-row justify-start mt-8">
             <TabButton
