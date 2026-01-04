@@ -19,16 +19,14 @@ const HeroSection = () => {
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-400 to-secondary-600">
               Hello, I&apos;m{" "}
             </span>
-            <br></br>
+            <br />
             <TypeAnimation
               sequence={[
                 "Software Engineer",
                 1000,
                 "Web Developer",
                 1000,
-                "Frontend Devloper",
-                1000,
-                "MERN stack Devloper",
+                "MERN stack Developer",
                 1000,
               ]}
               wrapper="span"
@@ -36,18 +34,23 @@ const HeroSection = () => {
               repeat={Infinity}
             />
           </h1>
-          <p className="text-[#ADB7BE] text-base sm:text-lg mb-6 lg:text-xl">
-            
-          </p>
+
+          <p className="text-[#ADB7BE] text-base sm:text-lg mb-6 lg:text-xl"></p>
+
           <div>
-            <Link
-              href="/#contact"
-              className="px-6 inline-block py-3 w-full sm:w-fit rounded-full mr-4 bg-gradient-to-br from-primary-500 to-secondary-500 hover:bg-slate-200 text-white"
+            {/* Hire Me button opens email */}
+            <a
+             href="https://mail.google.com/mail/?view=cm&fs=1&to=shivanahtrivedi@gmail.com&su=Hiring%20Opportunity%20for%20Shivansh&body=Hello%20Shivansh,%0D%0A%0D%0AI%20would%20like%20to%20connect%20with%20you%20regarding%20an%20opportunity.%0D%0A%0D%0ARegards,"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="px-6 inline-block py-3 w-full sm:w-fit rounded-full mr-4 bg-gradient-to-br from-primary-500 to-secondary-500 hover:bg-slate-200 text-white"
             >
               Hire Me
-            </Link>
+            </a>
+
+            {/* Download CV button */}
             <a
-              href="/shivanshResume.pdf"
+              href="/Resume Software Engineer.pdf"
               download
               className="px-1 inline-block py-1 w-full sm:w-fit rounded-full bg-gradient-to-br from-primary-500 to-secondary-500 hover:bg-slate-800 text-white mt-3"
             >
@@ -57,6 +60,8 @@ const HeroSection = () => {
             </a>
           </div>
         </motion.div>
+
+        {/* Hero Image */}
         <motion.div
           initial={{ opacity: 0, scale: 0.5 }}
           animate={{ opacity: 1, scale: 1 }}

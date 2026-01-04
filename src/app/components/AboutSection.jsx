@@ -9,11 +9,13 @@ const TAB_DATA = [
     id: "skills",
     content: (
       <ul className="list-disc pl-2">
+        <li>Pyhton</li>
+        <li>MERN stack</li>
         <li>Java</li>
-        <li>Node.js</li>
-        <li>Express.js</li>
-        <li>JavaScript</li>
+        <li>AI/ML</li>
+        <li>GenAi</li>
         <li>SQL</li>
+        <li>DSA</li>
        
       </ul>
     ),
@@ -25,7 +27,7 @@ const TAB_DATA = [
       <ul className="list-disc pl-2">
         <li>̥Bachelor of Engineering in Information Technology</li>
         <li>KJIT-Savli (GTU)</li>
-        <li>CGPA : 8.5</li>
+        <li>CGPA : 8.13</li>
       </ul>
     ),
   },
@@ -34,7 +36,7 @@ const TAB_DATA = [
     id: "certifications",
     content: (
       <ul className="list-disc pl-2">
-        <li>Solved 150+ Data Structures & Algorithms problems on LeetCode and HackerRank</li>
+        <li>Solved 200+ Data Structures & Algorithms problems on LeetCode and HackerRank</li>
         <li> Completed SAP Foundation Course.</li>
         <li> Participated in Odoo Hackathon and Adobe Hackathon, contributing to innovative
  solutions in team-based projects</li>
